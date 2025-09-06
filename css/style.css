@@ -1,0 +1,274 @@
+
+html {box-sizing: border-box; font-size: 16px;}
+*, *:before, *:after {box-sizing: inherit;}
+  
+body, h1, h2, h3, h4, h5, h6, p, ol, ul, a, a:visited {margin: 0; padding: 0; font-weight: normal; font-family:"Inter", sans-serif;
+color: white; text-decoration: none;}
+
+body{background-color: black;}
+  
+ul {list-style: none;}
+ol {list-style: disc; margin: 0; padding-left: 30px; padding-top: 10px;}
+  
+img {max-width: 100%;height: auto;}
+
+.contenitore {max-width: 1230px; margin: auto; padding: 0px 40px;}
+
+/*TIPOGRAFIA*/
+h1 { font-size: 64px; font-weight: 600; font-family: 'League Spartan', sans-serif; color: #C9B2FF; border: 5px solid; padding: 40px; }
+h2 { font-size: 32px; font-weight: 600; font-family: 'League Spartan', sans-serif; color: #A1BFFF;}
+h3 { font-size: 16px; font-weight: 600; font-family: 'League Spartan', sans-serif; color: #C9B2FF;}
+h4 { font-size: 14px; font-weight: 200; color: black;}
+h5 { font-size: 26px; font-weight: 400; color: #C9B2FF; padding: 20px 0 0 0;}
+h6 { font-size: 45px; font-weight: 600; font-family: 'League Spartan', sans-serif; color: #C9B2FF;margin-bottom: 50px;}
+p { font-size: 18px; font-weight: 300; text-align: left; text-wrap: pretty;}
+hr {border: none; height: 2px; background-color: #A1BFFF; margin: 20px 0 80px 0}
+.h1-underline{font-size: 64px; font-weight: 600; font-family: 'League Spartan', sans-serif; color: #C9B2FF; margin-top: 100px;}
+.h2-titolo {padding-bottom: 40px;}
+.titolo-underline{margin-top: 100px;}
+
+
+/*Header*/
+header {display: flex; justify-content: space-between; padding: 30px 15px; max-width: 1230px; margin: auto; align-items: center;}
+header a {color:#C9B2FF !important;}
+nav ul {display: flex; max-width: 500px; justify-content: space-between; gap: 40px;}
+
+.nav-home li:first-child a {color: white !important;}
+.nav-progetto li:nth-child(2) a {color: white !important;}
+.nav-mid-cafe li:nth-child(3) a {color: white !important;}
+.nav-info li:last-child a {color: white !important;}
+
+.contenitore .briciole {margin-top: 40px; margin-bottom: 90px;}
+.contenitore .briciole a {font-weight: 500;}
+.contenitore .briciole a:last-child {color: #A1BFFF;}
+
+
+/*Hero*/
+.info {position: relative;}
+
+.testo {position: absolute; background-color: rgba(0,0,0,0.7); color:#fff; width: 100%; height: 100%;  display: flex;
+padding: 20px; align-items: flex-end; text-align: left; justify-content: flex-start;}
+
+.image img {height: 400px; width: 100%; object-fit: cover;}
+
+.sinistra {max-width: 650px; margin: 80px auto 100px 0;}
+.sinistra p {margin-bottom: 20px;}
+
+.card-contenitore {display: grid; grid-template-columns:1fr 1fr 1fr; gap: 60px; justify-content: center; margin-bottom: 120px;}
+.card img {width: 100%; object-fit: cover; max-height: 456px; border-radius: 10px;}
+.card p {margin-top: 15px;}
+
+.card {transition: transform 0.3s ease, box-shadow 0.3s ease; cursor: pointer;}
+.card:hover {transform: scale(1.05);}
+.card:hover p .bold {color: white;}
+
+.testo-rettangolo-contenitore{border: 3px solid #A1BFFF; display: flex; justify-content: center; align-items: center;}
+
+.testo-rettangolo {padding: 0 70px;}
+.testo-rettangolo p {margin-bottom: 20px; margin-top: 20px;}
+    
+.rettangolo a {display: grid; grid-template-columns: 1fr 2fr; margin-top: 40px; margin-bottom: 100px;}
+.rettangolo img {width: 100%; height: 100%; object-fit: cover;}
+
+.bottone-container {margin-top: 20px; margin-bottom: 20px;}
+.bottone {display: inline-block; padding: 10px 20px; background-color: #A1BFFF; color: #fff; border-radius: 5px; 
+font-weight: bold; transition: background-color 0.3s ease, transform 0.3s ease;}
+.bottone:hover { background-color: #C9B2FF; transform: scale(1.05);}
+
+
+/*Main Burton - Progetto - Info*/
+.paragrafo-contenitore {display: flex; align-items: flex-start; justify-content: space-between;}
+.paragrafo-contenitore p {max-width: 672px; padding-bottom: 30px;}
+.paragrafo-contenitore .img-paragrafo {max-width: 435px;}
+.paragrafo-contenitore .img-paragrafo img {margin-bottom: 20px;}
+
+.banner{object-fit: cover; width: 100vw; margin-top: 120px; margin-bottom: 120px;}
+
+.prezzo {color: white;}
+.bold {font-weight: 600; color: #A1BFFF;}
+
+
+/*Main Chi siamo*/
+.chi-siamo {display: grid; grid-template-columns: 1fr 2fr; margin-top: 40px; margin-bottom: 100px;}
+.chi-siamo img {max-height: 260px; width: 100%; object-fit: cover;}
+
+
+/*Menù*/
+.snack-titolo {color: #A1BFFF; font-weight: 400; font-size: 23px; padding-bottom: 100px;}
+.snack-contenitore {display: flex; max-width: 500px; gap: 20px; align-items: center; padding-bottom: 40px; flex-wrap: wrap;}
+.snack-contenitore img{object-fit: scale-down; max-height: 180px !important; width: 180px !important;}
+
+.snack-griglia {display: grid; grid-template-columns: 1fr 1fr; padding-bottom: 100px;}
+.snack-griglia-first {display: grid; grid-template-columns: 1fr 1fr; padding-bottom: 20px;}
+.snack-griglia-last {display: grid;grid-template-columns: 1fr 1fr;}
+
+.elenco {max-width: 635px;}
+.elenco li {padding-bottom: 20px;}
+
+
+/*Film*/
+.film-contenitore {display: flex; align-items: flex-start; justify-content: space-between; flex-wrap: wrap; gap: 30px;}
+.film-contenitore p {max-width: 600px;padding-bottom: 30px;}
+.film-contenitore img{ width: 400px; max-width: 100%; height: auto;}
+.film-contenitore .film-testo {max-width: 600px; flex: 1;}
+.film-contenitore p:last-child {font-size: 16pt; border: 3px #A1BFFF solid; margin-top: 40px; padding: 20px 20px;}
+
+.lista {display: flex; justify-content: space-between; margin-bottom: 120px;}
+.orari {display: flex; justify-content: space-between; max-width: 400px; gap: 140px;}
+
+
+/*Footer*/
+footer {background-color: #A1BFFF; padding: 40px 0; margin-top: 100px;}
+footer .contenitore {display: flex;justify-content: space-between; align-items: center;}
+footer .contenitore a {color: black !important;}
+footer .contenitore ul {display: flex; gap:60px;}
+footer svg {max-width: 350px;}
+
+
+/*Responsive*/
+@media (min-width: 900px) {
+    .paragrafo-contenitore {flex-direction: row; justify-content: space-between; align-items: flex-start; gap: 50px;}
+    .paragrafo-contenitore .testo-paragrafo {width: 65%;}
+    .paragrafo-contenitore img {width:100%; max-width: 435px; padding-top: 0;}
+    .img-paragrafo {width: 100%; max-width: 335px;}
+
+    /*Main mid-cafè*/
+    .snack-griglia, .snack-griglia-first, .snack-griglia-last 
+    {grid-template-columns: 1fr 1fr; gap: 20px; padding-bottom: 80px;}
+
+    .snack-contenitore img {width: 100px; max-height: 100px;}
+    .snack-titolo {font-size: 20px; padding-bottom: 40px;}
+
+    /*Main Film*/
+    .film-contenitore {display: flex; align-items: flex-start; justify-content: space-between; gap: 30px;}
+    .film-contenitore img {width: 400px; max-width: 100%; height: auto;}
+    .film-contenitore .film-testo {max-width: 600px; flex: 1;}
+    .film-contenitore p {padding-bottom: 30px;}}
+
+@media (max-width: 900px){
+    
+    header{padding: 10px 20px;}
+
+    /*Footer*/
+    footer svg {max-width: 400px;}
+    footer .contenitore ul {font-size: 14px; gap:20px;}
+    footer{align-items: center;}
+
+    /*Main Burton - Progetto - Info*/
+    .paragrafo-contenitore {flex-direction: column; align-items: flex-start;}
+    .paragrafo-contenitore img {width: 100%; max-width: 100%; padding-top: 30px;}
+    .paragrafo-contenitore .testo-paragrafo {width: 100%;}
+    .paragrafo-contenitore p {padding: 0 0px 20px 0;}
+    .img-paragrafo {width: 100%; max-width: 435px;} 
+    hr {margin: 15px 0 45px 0}
+
+    /*Main Film*/
+    .film-contenitore {flex-direction: column; align-items: center; text-align: center;}
+    .film-contenitore img {width: 80%; max-width: 350px; margin-bottom: 20px;}
+    .film-testo {width: 90%; max-width: 700px; text-align: left;}
+
+    .orari { gap: 100px;}}
+
+@media (max-width: 700px){
+
+ .contenitore .margini {margin: 0 40px}
+    
+
+    /*Navigazione*/
+
+    nav ul {font-size: 18px; gap: 40px; padding-top: 10px;}
+    header{align-items: center; flex-direction: column;}
+
+    /*Hero*/
+    h1 { font-size: 46px; font-weight: 600;}
+
+    /*Main Home*/
+    .card-contenitore {grid-template-columns: 1fr; row-gap: 86px;}
+    .card{ max-width: 300px; margin: auto;}
+    .card p {font-size: 16px;}
+
+    .rettangolo a {grid-template-columns: 1fr; row-gap: 20px;}
+    .testo-rettangolo {padding: 5px 30px;}
+    .rettangolo img {height: auto;}
+
+    /*Footer*/
+    footer .contenitore ul {font-size: 14px; gap:40px;}
+    footer{align-items: center;}
+    footer .contenitore {flex-direction: column;}
+    footer svg {max-width: 300px;}
+
+    /*Main Burton - Progetto - Info*/
+    .paragrafo-contenitore {flex-direction: column; align-items: start;}
+    .paragrafo-contenitore img {width: 100%; padding-top: 40px;}
+    .paragrafo-contenitore p {padding: 0 10px 20px 0;}
+    .img-paragrafo {width: 100%; max-width: 335px;} 
+    hr {margin: 15px 0 45px 0}
+
+    /*Main Film*/
+    .film-contenitore img {width: 80%; max-width: 300px;}
+    .film-testo {width: 95%; padding: 0 15px;}
+    .film-contenitore p {font-size: 16px; line-height: 1.5; padding-bottom: 20px;}
+
+    .orari { gap: 60px;}}
+
+
+
+@media (max-width: 600px){
+
+    /*Navigazione*/
+    nav ul {gap: 20px;}
+    header{align-items: center;}
+
+    /*Hero*/
+    h1 { font-size: 40px; font-weight: 600;}
+    
+    /*Footer*/
+    footer svg {max-width: 220px;}
+    footer .contenitore ul {font-size: 14px; }
+    footer{align-items: center; }
+
+    /*Main Burton - Progetto - Info*/
+
+    .paragrafo-contenitore {flex-direction: column; align-items: start;}
+    .paragrafo-contenitore img {width: 100%; max-width: 100%; padding-top: 40px;}
+    .paragrafo-contenitore p {padding: 0 10px 20px 0;}
+    .img-paragrafo {width: 100%; max-width: 335px;} 
+    hr {margin: 15px 0 45px 0}
+
+    .banner {margin-top: 20px; margin-bottom: 60px;}
+
+    /*Main mid-cafè*/
+    .snack-griglia, .snack-griglia-first, .snack-griglia-last 
+    {flex-direction: column; gap: 30px; padding-bottom: 60px;}
+
+    .snack-contenitore {flex-direction: column; align-items: flex-start; max-width: 100%;}
+    .snack-contenitore img {width: 100px; max-height: 100px;}
+    .snack-titolo {font-size: 20px; padding-bottom: 20px;}
+
+    /*Main Film*/
+    .film-contenitore img {width: 100%; max-width: 260px;}
+    .film-testo {padding: 0 10px;}
+    .film-contenitore p {font-size: 15px; padding-bottom: 15px;}
+
+    .lista {flex-direction: column;}
+    .orari {gap:20px; padding-top: 40px;}
+    .lista .orari p{font-size: 14pt;}
+    .lista .bold {font-size: 20pt;}} 
+
+@media (max-width:300px){
+
+    /*Navigazione*/
+    header svg {max-width: 200px;}
+    nav ul { gap: 10px;}
+    header{align-items: center;}
+
+    /*Hero*/
+    h1 { font-size: 20px; font-weight: 600;}
+    
+    /*Footer*/
+    footer svg {max-width: 200px;}
+    footer{align-items: center;}
+}
+
+
+
